@@ -180,3 +180,13 @@ The CI matrix runs the full audit on Python 3.10, 3.11, and 3.12.
 ## Result scope
 
 The repository establishes executable symbolic consequences of the corrected encoded equation set. Global PDE analysis, physical interpretation, and empirical testing are maintained as separate evidence layers across the WCT research program.
+
+## Licence
+
+**All rights reserved.** You may run this repository for non-commercial scientific review,
+verification and replication, and publish what you find, including criticism. Any other use,
+including commercial use and redistribution, needs the author's written permission, and no patent
+licence is granted. The [LICENSE](LICENSE) has the full terms. It is a custom licence that legal
+counsel has not yet reviewed.
+
+Third-party material and works published elsewhere keep their own licences.
